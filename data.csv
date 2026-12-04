@@ -1,0 +1,29 @@
+Id,Start time,Completion time,Email,Name,What is your age? ,Approximately how many hours a week do you listen to music?,How many days per week do you listen to music? ,What's your favorite music genre? ,When do you listen to music most often? ,What platform do you use to listen to music? ,Do you prefer to listen to familiar songs or discovering new music? 
+1,11/9/26 16:11,11/9/26 16:12,anonymous,,18,8,3,Pop,At night ,Apple Music ,A combination of both 
+2,11/9/26 16:15,11/9/26 16:15,anonymous,,19,3,4,Christian,At night ,Spotify ,Mostly familiar songs
+3,11/9/26 16:15,11/9/26 16:15,anonymous,,24,3,7,Pop,Throughout the day ,Apple Music ,A combination of both 
+4,11/9/26 16:15,11/9/26 16:16,anonymous,,34,10,7,Christian,During the afternoon ,Spotify ,Mostly discovering new music 
+5,11/9/26 16:14,11/9/26 16:17,anonymous,,61,7,6,Christian,Throughout the day ,Radio ,No particular preference 
+6,11/9/26 16:18,11/9/26 16:19,anonymous,,18,2,7,Rock,Throughout the day ,Spotify ,Mostly familiar songs
+7,11/9/26 16:17,11/9/26 16:20,anonymous,,62,2,3,Christian,Throughout the day ,Spotify ,Mostly familiar songs
+8,11/9/26 16:19,11/9/26 16:20,anonymous,,41,5,3,R&B,In the morning ,Apple Music ,No particular preference 
+9,11/9/26 16:18,11/9/26 16:26,anonymous,,19,13,3,R&B,Throughout the day ,Other,A combination of both 
+10,11/9/26 16:27,11/9/26 16:29,anonymous,,21,12,5,R&B,I don't have a specific time ,Spotify ,A combination of both 
+11,11/9/26 16:32,11/9/26 16:33,anonymous,,40,20,7,Christian,Throughout the day ,Apple Music ,Mostly familiar songs
+12,11/9/26 16:36,11/9/26 16:38,anonymous,,40,4,7,Christian,Throughout the day ,Apple Music ,A combination of both 
+13,11/9/26 16:39,11/9/26 16:41,anonymous,,21,17,7,Rock,Throughout the day ,Spotify ,A combination of both 
+14,11/9/26 17:09,11/9/26 17:11,anonymous,,16,2,3,Pop,During the afternoon ,Other,Mostly familiar songs
+15,11/9/26 17:26,11/9/26 17:27,anonymous,,60,4,3,R&B,I don't have a specific time ,Other,Mostly familiar songs
+16,,,AI,,28,6,6,Rock,In the morning ,Spotify ,Discovering new music
+17,,,AI,,40,6,4,R&B,Throughout the day ,Other,A combination of both 
+18,,,AI,,33,4,2,Rock,At night ,Youtube,Mostly familiar songs
+19,,,AI,,20,11,5,pop,In the morning ,Spotify ,A combination of both 
+20,,,AI,,18,13,7,Pop,Throughout the day ,Radio ,Mostly familiar songs
+21,,,AI,,16,8,4,Christian,At night ,Apple Music ,Mostly familiar songs
+22,,,AI,,55,3,2,R&B,Throughout the day ,Spotify ,A combination of both 
+23,,,AI,,27,12,5,Pop,Throughout the day ,Apple Music ,A combination of both 
+24,,,AI,,19,7,3,R&B,In the morning ,Other,No particular preference 
+25,,,AI,,39,10,7,Pop,Throughout the day ,Spotify ,Mostly familiar songs
+26,46335.84909,46335.85014,anonymous,,34,8,7,Christian,Throughout the day ,Apple Music ,Mostly discovering new music 
+27,46336.32179,46336.32265,anonymous,,62,6,7,R&B,Throughout the day ,Other,A combination of both 
+28,46336.35441,46336.35554,anonymous,,63,18,6,R&B,Throughout the day ,Other,A combination of both 

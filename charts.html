@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charts | Student Music Survey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Music Listening Survey</h1>
+    <p>CS 111 – Project 03 Demonstration</p>
+
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="analysis.html">Data and Analysis</a> |
+        <a href="charts.html">Charts</a> |
+        <a href="results.html">Results and Conclusions</a>
+    </p>
+    <hr>
+
+    <h2>Survey Charts</h2>
+    <p>These three charts summarize all 28 survey entries, including 18 actual responses and 10 AI-generated responses.</p>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <h3>Favorite Music Genre</h3>
+    <p>Number of respondents who selected each favorite music genre.</p>
+
+    <canvas width="500" height="240" id="genreChart" role="img" aria-label="Favorite music genre among 28 survey entries.">
+        Favorite music genre among 28 survey entries.
+    </canvas>
+
+    <script>
+        // Chart 1: Bar chart showing favorite music genres.
+        new Chart(document.getElementById('genreChart'), {
+            type: 'bar',
+            data: {
+                labels: ['R&B', 'Christian', 'Pop', 'Rock'],
+                datasets: [{
+                    label: 'Number of Respondents',
+                    data: [9, 8, 7, 4],
+                    backgroundColor: ['#3276a8', '#e39842', '#68a68b', '#9b82b8']
+                }]
+            },
+            options: {
+                responsive: false,
+                plugins: {
+                    title: { display: true, text: 'Favorite Music Genre' },
+                    legend: { display: false }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: { precision: 0 },
+                        title: { display: true, text: 'Number of Respondents' }
+                    }
+                }
+            }
+        });
+    </script>
+
+    <h3>Music Streaming Platform</h3>
+    <p>Which music platform respondents use most often.</p>
+
+    <canvas width="500" height="240" id="platformChart" role="img" aria-label="Music streaming platform preferences.">
+        Music streaming platform preferences.
+    </canvas>
+
+    <script>
+        // Chart 2: Pie chart showing music streaming platforms.
+        new Chart(document.getElementById('platformChart'), {
+            type: 'pie',
+            data: {
+                labels: ['Spotify', 'Apple Music', 'Other', 'Radio', 'YouTube'],
+                datasets: [{
+                    label: 'Number of Respondents',
+                    data: [10, 8, 7, 2, 1],
+                    backgroundColor: ['#3276a8', '#e39842', '#68a68b', '#9b82b8', '#d16b75']
+                }]
+            },
+            options: {
+                responsive: false,
+                plugins: {
+                    title: { display: true, text: 'Preferred Music Streaming Platform' },
+                    legend: { position: 'bottom' }
+                }
+            }
+        });
+    </script>
+
+    <h3>Weekly Music Listening Hours by Genre</h3>
+    <p>Average number of hours spent listening to music each week by favorite genre.</p>
+
+    <canvas width="500" height="240" id="hoursChart" role="img" aria-label="Average weekly music listening hours by genre.">
+        Average weekly music listening hours by genre.
+    </canvas>
+
+    <script>
+        // Chart 3: Bar chart showing average weekly listening hours by genre.
+        new Chart(document.getElementById('hoursChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Pop', 'Christian', 'Rock', 'R&B'],
+                datasets: [{
+                    label: 'Average Hours per Week',
+                    data: [8.43, 7.75, 7.25, 8.22],
+                    backgroundColor: '#3276a8'
+                }]
+            },
+            options: {
+                responsive: false,
+                plugins: {
+                    title: { display: true, text: 'Average Weekly Music Listening Hours by Genre' },
+                    legend: { display: false }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'Average Hours per Week' }
+                    }
+                }
+            }
+        });
+    </script>
+
+    <hr>
+    <p>Survey results based on 28 entries: 18 actual respondents and 10 AI-generated responses.</p>
+</body>
+</html>
